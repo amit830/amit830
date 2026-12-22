@@ -39,15 +39,15 @@ I'm a developer with a creative background in Graphic Design and Video Editing, 
 
 ### GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amit830&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amit830&layout=compact&theme=tokyonight&hide_border=true)
 
 ### Connect With Me
 
 - Portfolio: https://cre8tive-amit.vercel.app
 - Behance: https://www.behance.net/amitsharma830
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
+- GitHub: https://github.com/amit830
 
 ---
 
